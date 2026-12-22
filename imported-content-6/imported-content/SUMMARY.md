@@ -1,0 +1,15 @@
+# Table of contents
+
+* [01 🚀 Kaip prisijungti](README.md)
+* [02 🎭 RP sąvokos](02-rp-savokos.md)
+* [00 🌴 Sveiki atvykę į SOUTHRP](00-sveiki-atvyke-i-southrp.md)
+* [05 💼 Darbai ir organizacijos](05-darbai-ir-organizacijos.md)
+* [06 🚗 Transportas ir garažai](06-transportas-ir-garazai.md)
+* [08 🧭 Naujoko gidas](08-naujoko-gidas.md)
+* [04 🚨 Nusikalstamos veiklos](04-nusikalstamos-veiklos.md)
+* [09 ❓ Dažniausiai užduodami klausimai](09-dazniausiai-uzduodami-klausimai.md)
+* [07 ⌨️ Komandos ir valdymas](07-komandos-ir-valdymas.md)
+* [03 📜 Serverio ir RP taisyklės](03-serverio-ir-rp-taisykles.md)
+* [10 🛠️ Pagalba ir pranešimai](10-pagalba-ir-pranesimai.md)
+* [11 🔗 Oficialios nuorodos](11-oficialios-nuorodos.md)
+* [12 💬 Discord taisyklės](12-discord-taisykles.md)
