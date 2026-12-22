@@ -1,0 +1,162 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: SouthRP pagalba Docs
+  structure:
+    - type: section
+      key: section-1
+      title: SouthRP Pagalba
+      path: home
+      description: ""
+      icon: house
+      default: true
+      children:
+        - type: space
+          key: space-12
+          title: SouthRP Pagalba
+          path: imported-content
+          default: true
+          content:
+            directory: ./imported-content-6/imported-content
+    - type: section
+      key: section-2
+      title: Documentation
+      path: documentation
+      icon: book-blank
+      children:
+        - type: space
+          key: space-1
+          title: Documentation
+          path: documentation
+          default: true
+          content:
+            directory: ./documentation
+    - type: section
+      key: section-3
+      title: API Reference
+      path: api-reference
+      icon: terminal
+      children:
+        - type: space
+          key: space-2
+          title: API Reference
+          path: api-reference
+          default: true
+          content:
+            directory: ./api-reference
+    - type: section
+      key: section-4
+      title: Changelog
+      path: changelog
+      icon: clock-rotate-left
+      children:
+        - type: space
+          key: space-3
+          title: Changelog
+          path: changelog
+          default: true
+          content:
+            directory: ./changelog
+    - type: section
+      key: section-5
+      title: Help Center
+      path: help-center
+      icon: life-ring
+      children:
+        - type: space
+          key: space-4
+          title: Help Center
+          path: help-center
+          default: true
+          content:
+            directory: ./help-center
+    - type: section
+      key: section-6
+      title: Imported content
+      path: imported-content
+      children:
+        - type: space
+          key: space-5
+          title: Imported content
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content
+    - type: section
+      key: section-7
+      title: Imported content
+      path: imported-content-1
+      children:
+        - type: space
+          key: space-6
+          title: SouthRP Pagalba
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content-1/imported-content
+    - type: section
+      key: section-8
+      title: Imported content
+      path: imported-content-2
+      children:
+        - type: space
+          key: space-7
+          title: Imported content
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content-2/imported-content
+    - type: section
+      key: section-9
+      title: Imported content
+      path: imported-content-3
+      children:
+        - type: space
+          key: space-8
+          title: Imported content
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content-3/imported-content
+    - type: section
+      key: section-10
+      title: Imported content
+      path: imported-content-4
+      children:
+        - type: space
+          key: space-9
+          title: SouthRP Pagalba
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content-4/imported-content
+    - type: section
+      key: section-11
+      title: Imported content
+      path: imported-content-5
+      children:
+        - type: space
+          key: space-10
+          title: Imported content
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content-5/imported-content
+    - type: section
+      key: section-12
+      title: Imported content
+      path: imported-content-6
+      children:
+        - type: space
+          key: space-11
+          title: SouthRP Pagalba
+          path: imported-content
+          default: true
+          draft: true
+          content:
+            directory: ./imported-content-6/imported-content
